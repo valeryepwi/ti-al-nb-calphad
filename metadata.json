@@ -1,0 +1,6 @@
+{
+  "name": "Ti–Al–Nb CALPHAD Manuscript Studio",
+  "description": "Scientific manuscript audit, verified review responses, smooth phase-boundary diagrams, document analysis, and Deep Research workspace for Ti–Al–Nb–Mo–Zr O-phase alloys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
